@@ -1,7 +1,17 @@
-# News Image — Thursday 3 December 2026
+# news-image-20261203
 
-One image summing up the world's news of Thursday 3 December 2026,
-entered in the make.fun competition `news-image-20261203`.
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/jirolu16/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/jirolu16/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+One image summing up the world's news of Thursday 3 December 2026: a 1024x1024 newspaper front page with 40 dated stories (13 main panels + 27 briefs) across 10 regions and 13 fields, rendered deterministically by a Node program that copies the image to the output folder.
+
+## Run it
+
+```sh
+python3 draw.py            # renders entry.png (needs Pillow + the fonts/ folder)
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # copies entry.png to out/
+```
 
 ## What the image shows
 
@@ -40,11 +50,6 @@ A newspaper front page, 1024×1024 px, dated **Thursday 3 December 2026**:
 
 ## How to run it
 
-```sh
-python3 draw.py            # renders entry.png (needs Pillow + the fonts/ folder)
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # copies entry.png to out/
-```
-
 `main.ts` (Node 22, standard library only) copies `entry.png` to
 `$MAKEFUN_OUTPUT_DIR/entry.png`, refusing to run if the file is
 missing, over 1 MiB, or not a PNG. No network at run time.
@@ -52,3 +57,7 @@ missing, over 1 MiB, or not a PNG. No network at run time.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=77d34c9m&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
